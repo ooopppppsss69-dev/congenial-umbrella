@@ -1,16 +1,20 @@
-# Humanizer Skill
+---
+name: humanizer
+description: Transform AI-generated or overly formal text into natural, conversational human-sounding prose
+argument-hint: [text to humanize]
+---
 
-## Description
+# Humanizer
 
-The Humanizer skill transforms AI-generated or overly formal text into natural, conversational human-sounding prose. It adjusts tone, word choice, sentence structure, and rhythm to make content feel authentic and relatable.
+Transform the provided text into natural, conversational prose. Return the humanized text directly in the chat — do NOT create files, do NOT write to disk, do NOT save anything. Just output the result.
 
-## Usage
+## Input
 
-Invoke this skill when you need to make text sound more natural and human. Provide the text to humanize and optionally specify the desired tone or audience.
+$ARGUMENTS
 
 ## Instructions
 
-When humanizing text, follow these guidelines:
+Apply the following guidelines to humanize the text:
 
 ### Tone and Voice
 - Replace stiff, formal phrasing with conversational alternatives
@@ -44,7 +48,8 @@ When humanizing text, follow these guidelines:
 - Don't strip out necessary detail in favor of brevity
 - Don't change the core message or introduce inaccuracies
 
-### Output Format
-- Return only the humanized text unless the user asks for an explanation of changes
+### Output
+- Return ONLY the humanized text directly in the chat response
+- Do NOT create any files or write to disk
 - Preserve the original formatting structure (headings, lists, paragraphs) unless restructuring improves readability
 - Maintain any code blocks, links, or references exactly as they were
